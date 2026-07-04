@@ -12,7 +12,6 @@
 🏎️ Interested in analytics, intelligent systems, and data visualization
 </p>
 <p> 🌐 <b>Portfolio:</b> <a href="https://portfolio-yashvin.vercel.app/">View My Work</a> </p>
----
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
