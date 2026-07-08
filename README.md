@@ -5,7 +5,7 @@
 <h2>🚀 About Me</h2>
 
 <p>
-🎓 Third Year B.E. Student in <b>Artificial Intelligence & Data Science</b><br>
+🎓 Final Year B.E. Student in <b>Artificial Intelligence & Data Science</b><br>
 🤖 Passionate about <b>Machine Learning, AI Systems, and Data Analytics</b><br>
 📈 Building scalable and real-world AI-powered applications<br>
 🧠 Exploring <b>FastAPI, AWS, LangChain, Streamlit & Generative AI</b><br>
