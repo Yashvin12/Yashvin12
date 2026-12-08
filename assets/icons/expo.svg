@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="Expo / RN">
+  <style>
+    .label {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      fill: #8B949E;
+    }
+    .ring {
+      fill: #0D1117;
+      stroke: #30363D;
+      stroke-width: 1.5;
+    }
+    @media (prefers-color-scheme: light) {
+      .label { fill: #57606A; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="g_expo" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E6EDF3" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="40" cy="30" r="25" class="ring" />
+  <circle cx="40" cy="30" r="24" fill="url(#g_expo)" />
+  <circle cx="40" cy="30" r="25" fill="none" stroke="#E6EDF3" stroke-opacity="0.35" stroke-width="1" />
+  <g transform="translate(27, 17) scale(1.0833)">
+    <path d="M0 20.084c.043.53.23 1.063.718 1.778.58.849 1.576 1.315 2.303.567.49-.505 5.794-9.776 8.35-13.29a.761.761 0 011.248 0c2.556 3.514 7.86 12.785 8.35 13.29.727.748 1.723.282 2.303-.567.57-.835.728-1.42.728-2.046 0-.426-8.26-15.798-9.092-17.078-.8-1.23-1.044-1.498-2.397-1.542h-1.032c-1.353.044-1.597.311-2.398 1.542C8.267 3.991.33 18.758 0 19.77Z" fill="#FFFFFF" />
+  </g>
+  <text x="40" y="71" text-anchor="middle" class="label">Expo / RN</text>
+</svg>
