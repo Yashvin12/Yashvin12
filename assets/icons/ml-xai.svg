@@ -1,0 +1,5 @@
+<svg width="160.5" height="48" viewBox="0 0 856 256" fill="none" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<g transform="translate(0, 0)"><title>XGBoost</title><rect width="256" height="256" fill="#242938" rx="60"/><g transform="translate(48, 48) scale(6.6667)"><path d="M4 4l6.5 8L4 20h3.6l4.4-5.6L16.4 20H20l-6.5-8L20 4h-3.6L12 9.6 7.6 4H4z" fill="#FF6600"/></g></g>
+<g transform="translate(300, 0)"><title>SHAP</title><rect width="256" height="256" fill="#242938" rx="60"/><g transform="translate(48, 48) scale(6.6667)"><path d="M4 17h4v3H4v-3zm6-7h4v10h-4V10zm6-6h4v16h-4V4z" fill="#C084FC"/></g></g>
+<g transform="translate(600, 0)"><title>OR-Tools</title><rect width="256" height="256" fill="#242938" rx="60"/><g transform="translate(48, 48) scale(6.6667)"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5zm0 2.3l6.5 3.6L12 11.5 5.5 7.9 12 4.3zM5 9.6l6 3.3v6.5l-6-3.3V9.6zm8 9.8v-6.5l6-3.3v6.5l-6 3.3z" fill="#60A5FA"/></g></g>
+</svg>
